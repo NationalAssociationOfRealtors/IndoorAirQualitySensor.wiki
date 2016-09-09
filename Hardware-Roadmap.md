@@ -1,6 +1,6 @@
 v.04
 
-* Ceramic Antennae
+* SMA Antennae
 
 v0.5
 
