@@ -1,3 +1,12 @@
+v0.6
+
+* Added CCS811 gas sensor (custom eagle library; replaced IAQ core)
+* Added thermal isolation for all sensors
+* Rearranged all components to accommodate for thermal isolation
+* Ripped up all traces and rerouted them based on new arrangement
+* Temporarily removed ADMP401 mic + opamp (previous design was incorrect; requires envelop follower circuit for sound intensity measurements from analog signals)
+* Removed SS pin of radio from the ISP header - no longer necessary, since radio is on board.
+
 v0.5
 
 * Removed NPN transistor
