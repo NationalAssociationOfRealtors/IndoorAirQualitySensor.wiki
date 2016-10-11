@@ -1,3 +1,9 @@
+v0.7
+
+* Slightly increased board dimensions to accommodate for mounting holes
+* Rounded board corners
+* Rerouted some traces
+
 v0.6
 
 * Added CCS811 gas sensor (custom eagle library; replaced IAQ core)
