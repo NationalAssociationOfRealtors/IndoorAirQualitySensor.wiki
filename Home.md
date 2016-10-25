@@ -1,3 +1,3 @@
 Welcome to the SensorBoard wiki!
 
-[Hardware Roadmap](https://github.com/NationalAssociationOfRealtors/SensorBoard/wiki/Hardware-Roadmap)
+[Release Notes](https://github.com/NationalAssociationOfRealtors/IndoorAirQualitySensor/wiki/Release-Notes)
